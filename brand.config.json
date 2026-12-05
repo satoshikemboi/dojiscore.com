@@ -1,11 +1,11 @@
 {
-    "brand_name": "YourBrand",
-    "brand_domain": "yourbrand.com",
+    "brand_name": "DojiScore",
+    "brand_domain": "dojiscore.com",
     "brand_hostname": {
-        "staging": "staging.yourbrand.com/dashboard",
-        "production": "yourbrand.com/dashboard"
+        "staging": "staging.dojiscore.com/dashboard",
+        "production": "dojiscore.com/dashboard"
     },
-    "domain_name": "YourBrand.com",
+    "domain_name": "dojiscore.com",
     "colors": {
         "primary": "#f73b3b",
         "secondary": "#64748b",
@@ -89,10 +89,10 @@
         },
         "hostname": {
             "production": {
-                "com": "bot.yourbrand.com"
+                "com": "bot.dojiscore.com"
             },
             "staging": {
-                "com": "staging-bot.yourbrand.com"
+                "com": "staging-bot.dojiscore.com"
             }
         },
         "auth2_url": {
